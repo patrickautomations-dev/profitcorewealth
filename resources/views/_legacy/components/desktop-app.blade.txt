@@ -1,0 +1,80 @@
+<!-- Desktop App Download Section -->
+<div class="w-full bg-gradient-to-br from-gray-900 to-gray-800 py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- Left Side - Image -->
+            <div class="flex justify-center lg:justify-start">
+                <div class="relative">
+                    <!-- Main Device Mockup Image -->
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="{{ asset('/images/download-pc-light.webp') }}" 
+                             alt="Trading Platform Preview" 
+                             class="w-full max-w-md lg:max-w-lg h-auto">
+                    </div>
+                    <!-- Decorative elements -->
+                    <div class="absolute -top-4 -left-4 w-20 h-20 bg-red-500/20 rounded-full blur-xl"></div>
+                    <div class="absolute -bottom-4 -right-4 w-20 h-20 bg-red-500/20 rounded-full blur-xl"></div>
+                </div>
+            </div>
+            
+            <!-- Right Side - Content -->
+            <div class="text-center lg:text-left">
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 bg-red-500/10 px-3 py-1 rounded-full mb-6">
+                    <div class="w-2 h-2 bg-red-500 rounded-full animate-pulse"></div>
+                    <span class="text-red-400 text-sm font-medium">Coming Soon</span>
+                </div>
+                
+                <!-- Heading -->
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+                    Desktop App Download
+                </h2>
+                <p class="text-xl text-gray-300 mb-3">
+                    Trade Crypto Anywhere, Anytime
+                </p>
+                <p class="text-gray-400 text-base mb-8 max-w-md mx-auto lg:mx-0">
+                    Our mobile and desktop trading platform is currently under development. 
+                    Sign up to get early access and be the first to know when we launch.
+                </p>
+                
+                <!-- Early Access Button (opens email client) -->
+                <div class="max-w-md mx-auto lg:mx-0">
+                    <a href="mailto:earlyaccess@profitcorewealth.com?subject=Early%20Access%20Request&body=I%20would%20like%20to%20be%20notified%20when%20the%20Profitcorewealth%20app%20launches.%0A%0AName%3A%20%0AEmail%3A%20" 
+                       class="inline-flex items-center justify-center w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white font-semibold transition-all duration-300 shadow-lg hover:shadow-xl">
+                        Get Early Access
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </a>
+                    <p class="text-xs text-gray-500 mt-3">
+                        * Be the first to know when our app launches. No spam, unsubscribe anytime.
+                    </p>
+                </div>
+                
+                <!-- Platform Icons -->
+                <div class="flex items-center justify-center lg:justify-start gap-6 mt-8 pt-6 border-t border-gray-700">
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                        <span class="text-sm">Desktop App</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                        <span class="text-sm">Mobile App</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                        <span class="text-sm">Secure Trading</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>

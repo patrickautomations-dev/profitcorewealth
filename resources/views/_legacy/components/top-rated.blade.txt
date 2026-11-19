@@ -1,0 +1,317 @@
+<section class="relative overflow-hidden bg-[#200404]" style="background: linear-gradient(135deg, #1c0505 0%, #3a0d0d 55%, #1c0505 100%);">
+
+    <!-- Background Decorations -->
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+        <!-- Aurora top right -->
+        <div class="absolute -top-40 -right-32 w-[38rem] h-[38rem] rounded-full bg-gradient-to-br from-red-600/30 via-red-500/10 to-transparent blur-3xl"></div>
+        <!-- Aurora bottom left -->
+        <div class="absolute -bottom-48 -left-40 w-[40rem] h-[40rem] rounded-full bg-gradient-to-tr from-red-700/30 via-red-600/10 to-transparent blur-3xl"></div>
+        <!-- Center crimson bloom -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[70rem] h-[46rem] rounded-full" style="background: radial-gradient(ellipse at center, rgba(225,29,72,0.14), transparent 65%);"></div>
+        <!-- Fine dot grid -->
+        <div class="absolute inset-0 opacity-30" style="background-image: radial-gradient(rgba(248,113,113,0.10) 1px, transparent 1px); background-size: 34px 34px;"></div>
+        <!-- Softening fade to next section -->
+        <div class="absolute bottom-0 inset-x-0 h-40 bg-gradient-to-b from-transparent to-[#140303]"></div>
+    </div>
+
+    <!-- International Orbit Rings (decorative globe) -->
+    <div class="absolute right-[-14rem] top-1/2 -translate-y-1/2 w-[42rem] h-[42rem] rounded-full border border-red-500/10 animate-spin-slow pointer-events-none" aria-hidden="true"></div>
+    <div class="absolute right-[-10rem] top-1/2 -translate-y-1/2 w-[34rem] h-[34rem] rounded-full border border-dashed border-red-500/10 animate-spin-slow-reverse pointer-events-none" aria-hidden="true"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 py-16 lg:py-24">
+
+        <!-- Centered Global Header -->
+        <div class="text-center max-w-3xl mx-auto mb-14 lg:mb-20">
+            <div class="inline-flex items-center gap-2.5 rounded-full border border-red-500/25 bg-red-500/10 px-4 py-1.5 backdrop-blur">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-70"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+                </span>
+                <span class="text-[11px] font-bold uppercase tracking-[0.25em] text-red-300">Globally Recognised</span>
+            </div>
+
+            <h1 class="mt-6 text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.1]">
+                Trusted. Proven.
+                <span class="block bg-gradient-to-r from-red-400 via-red-300 to-rose-300 bg-clip-text text-transparent">Top-Rated. Here's Why.</span>
+            </h1>
+
+            <p class="mt-5 text-base sm:text-lg text-white/60 leading-relaxed mx-auto max-w-xl">
+                Profitcorewealth is recognised across global markets as one of the most reliable investment
+                platforms — trusted by over 500,000 active traders in more than 170 countries.
+            </p>
+
+            <!-- Regulators — international credibility -->
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-2.5">
+                <span class="text-[11px] uppercase tracking-wider text-white/40 font-semibold mr-1">Regulated in:</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[11px] font-semibold text-white/70"><svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9.936c0 5.745 3.682 10.704 9 12.128 5.318-1.424 9-6.383 9-12.128 0-1.42-.113-2.791-.382-4.08z"/></svg>FCA · UK</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[11px] font-semibold text-white/70"><svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9.936c0 5.745 3.682 10.704 9 12.128 5.318-1.424 9-6.383 9-12.128 0-1.42-.113-2.791-.382-4.08z"/></svg>ASIC · AU</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[11px] font-semibold text-white/70"><svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9.936c0 5.745 3.682 10.704 9 12.128 5.318-1.424 9-6.383 9-12.128 0-1.42-.113-2.791-.382-4.08z"/></svg>CySEC · EU</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[11px] font-semibold text-white/70"><svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9.936c0 5.745 3.682 10.704 9 12.128 5.318-1.424 9-6.383 9-12.128 0-1.42-.113-2.791-.382-4.08z"/></svg>DFSA · UAE</span>
+                <span class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[11px] font-semibold text-white/70"><svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9.936c0 5.745 3.682 10.704 9 12.128 5.318-1.424 9-6.383 9-12.128 0-1.42-.113-2.791-.382-4.08z"/></svg>FSCA · ZA</span>
+            </div>
+        </div>
+
+        <!-- Two Column Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+
+            <!-- LEFT SIDE --- Trust + FAQ -->
+            <div class="space-y-8">
+
+                <!-- Glass Stat Tiles -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-4">
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md px-3.5 py-5 text-center shadow-xl shadow-black/20">
+                        <p class="text-2xl sm:text-3xl font-extrabold text-white">500k+</p>
+                        <p class="mt-1.5 text-[11px] sm:text-xs text-white/50 font-medium">Active Traders</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md px-3.5 py-5 text-center shadow-xl shadow-black/20">
+                        <p class="text-2xl sm:text-3xl font-extrabold bg-gradient-to-r from-red-400 to-rose-300 bg-clip-text text-transparent">$50B+</p>
+                        <p class="mt-1.5 text-[11px] sm:text-xs text-white/50 font-medium">Monthly Volume</p>
+                    </div>
+                    <div class="rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur-md px-3.5 py-5 text-center shadow-xl shadow-black/20">
+                        <p class="text-2xl sm:text-3xl font-extrabold text-white">4.9<span class="text-lg text-white/60">/5</span></p>
+                        <p class="mt-1.5 text-[11px] sm:text-xs text-white/50 font-medium">Trustpilot Score</p>
+                    </div>
+                </div>
+
+                <!-- FAQ SECTION -->
+                <div class="rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-md p-5 sm:p-6">
+                    <h3 class="flex items-center gap-2.5 text-white font-bold text-lg mb-5">
+                        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-red-600 to-red-500 flex items-center justify-center shadow-lg shadow-red-900/40">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </span>
+                        Frequently Asked Questions
+                    </h3>
+
+                    <div class="space-y-2.5" x-data="{ openFAQ: null }">
+                        <!-- FAQ Item -->
+                        <div class="rounded-xl border border-white/10 bg-white/[0.04] overflow-hidden transition-all duration-300" :class="openFAQ === 1 ? 'border-red-500/40 bg-red-500/[0.06]' : 'hover:bg-white/[0.06]'">
+                            <button @click="openFAQ = openFAQ === 1 ? null : 1" class="w-full text-left px-4 py-3.5 flex items-center justify-between gap-4">
+                                <span class="text-sm font-semibold text-white inline-flex items-center gap-3">
+                                    <span class="text-red-500 text-xs font-black">01</span> Is Profitcorewealth regulated?
+                                </span>
+                                <span class="w-6 h-6 rounded-full bg-red-500/15 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3.5 h-3.5 text-red-400 transition-transform duration-300" :class="{'rotate-180': openFAQ === 1}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div x-show="openFAQ === 1" x-collapse class="px-4 pb-4">
+                                <p class="text-white/50 text-xs leading-relaxed pl-8">Yes, fully regulated by FCA, CySEC, and ASIC with complete client fund segregation.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 2 -->
+                        <div class="rounded-xl border border-white/10 bg-white/[0.04] overflow-hidden transition-all duration-300" :class="openFAQ === 2 ? 'border-red-500/40 bg-red-500/[0.06]' : 'hover:bg-white/[0.06]'">
+                            <button @click="openFAQ = openFAQ === 2 ? null : 2" class="w-full text-left px-4 py-3.5 flex items-center justify-between gap-4">
+                                <span class="text-sm font-semibold text-white inline-flex items-center gap-3">
+                                    <span class="text-red-500 text-xs font-black">02</span> What is the minimum deposit?
+                                </span>
+                                <span class="w-6 h-6 rounded-full bg-red-500/15 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3.5 h-3.5 text-red-400 transition-transform duration-300" :class="{'rotate-180': openFAQ === 2}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div x-show="openFAQ === 2" x-collapse class="px-4 pb-4">
+                                <p class="text-white/50 text-xs leading-relaxed pl-8">Just $100 for a Standard account, with zero commission on shares worldwide.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 3 -->
+                        <div class="rounded-xl border border-white/10 bg-white/[0.04] overflow-hidden transition-all duration-300" :class="openFAQ === 3 ? 'border-red-500/40 bg-red-500/[0.06]' : 'hover:bg-white/[0.06]'">
+                            <button @click="openFAQ = openFAQ === 3 ? null : 3" class="w-full text-left px-4 py-3.5 flex items-center justify-between gap-4">
+                                <span class="text-sm font-semibold text-white inline-flex items-center gap-3">
+                                    <span class="text-red-500 text-xs font-black">03</span> Which instruments can I trade?
+                                </span>
+                                <span class="w-6 h-6 rounded-full bg-red-500/15 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3.5 h-3.5 text-red-400 transition-transform duration-300" :class="{'rotate-180': openFAQ === 3}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div x-show="openFAQ === 3" x-collapse class="px-4 pb-4">
+                                <p class="text-white/50 text-xs leading-relaxed pl-8">2,000+ instruments including Forex, Indices, Commodities, Shares and Crypto.</p>
+                            </div>
+                        </div>
+
+                        <!-- FAQ Item 4 -->
+                        <div class="rounded-xl border border-white/10 bg-white/[0.04] overflow-hidden transition-all duration-300" :class="openFAQ === 4 ? 'border-red-500/40 bg-red-500/[0.06]' : 'hover:bg-white/[0.06]'">
+                            <button @click="openFAQ = openFAQ === 4 ? null : 4" class="w-full text-left px-4 py-3.5 flex items-center justify-between gap-4">
+                                <span class="text-sm font-semibold text-white inline-flex items-center gap-3">
+                                    <span class="text-red-500 text-xs font-black">04</span> Is a demo account available?
+                                </span>
+                                <span class="w-6 h-6 rounded-full bg-red-500/15 flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-3.5 h-3.5 text-red-400 transition-transform duration-300" :class="{'rotate-180': openFAQ === 4}" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div x-show="openFAQ === 4" x-collapse class="px-4 pb-4">
+                                <p class="text-white/50 text-xs leading-relaxed pl-8">Free unlimited demo account with $100k virtual funds and real-time market data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE --- Ranking Leaderboard Card -->
+            <div class="relative lg:sticky lg:top-32">
+                <!-- Halo behind card -->
+                <div class="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-red-600/25 via-red-500/10 to-transparent blur-2xl"></div>
+
+                <div class="relative rounded-[1.75rem] border border-white/10 bg-white/[0.04] backdrop-blur-xl overflow-hidden shadow-2xl shadow-black/40 p-6 sm:p-8">
+                    <!-- Top accent bar -->
+                    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-red-500 to-transparent"></div>
+
+                    <!-- Card Header -->
+                    <div class="flex flex-col items-center text-center mb-7">
+                        <div class="bg-gradient-to-br from-white/15 to-white/5 rounded-full p-4 ring-1 ring-white/15 shadow-lg shadow-black/30">
+                            <img src="/images/profitcorewealth-logo.png" alt="Profitcorewealth Logo" class="h-16 sm:h-20 w-auto">
+                        </div>
+                        <span class="mt-5 text-3xl sm:text-4xl font-black text-white tracking-tight">Profitcorewealth</span>
+                        <div class="mt-3 flex items-center gap-2">
+                            <span class="w-8 h-0.5 bg-gradient-to-r from-transparent to-red-500 rounded-full"></span>
+                            <span class="w-2 h-2 bg-red-500 rotate-45"></span>
+                            <span class="w-8 h-0.5 bg-gradient-to-l from-transparent to-red-500 rounded-full"></span>
+                        </div>
+                        <p class="mt-3 text-red-400 text-[11px] font-bold uppercase tracking-[0.22em]">#1 Rated Global Platform 2026</p>
+                    </div>
+
+                    <!-- Official Ranking Highlight -->
+                    <div class="text-center mb-7">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 bg-gradient-to-r from-red-600/30 to-red-500/15 border border-red-500/30 rounded-full mb-5">
+                            <svg class="w-3.5 h-3.5 text-red-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9.936c0 5.745 3.682 10.704 9 12.128 5.318-1.424 9-6.383 9-12.128 0-1.42-.113-2.791-.382-4.08z"></path>
+                            </svg>
+                            <span class="text-[11px] font-bold text-red-300 uppercase tracking-widest">Official Ranking</span>
+                        </div>
+                        <div class="flex items-end justify-center gap-3">
+                            <span class="text-7xl font-black bg-gradient-to-b from-white to-white/50 bg-clip-text text-transparent leading-none">#1</span>
+                            <span class="text-white/40 text-sm leading-10 pb-1.5">out of<br/>50+</span>
+                        </div>
+                        <p class="mt-4 text-white/55 text-sm leading-relaxed max-w-sm mx-auto">Top-rated investment platform by the Investment Trends Global Survey and Financial Times 2026.</p>
+                    </div>
+
+                    <!-- Watch divider -->
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="flex-1 h-px bg-gradient-to-r from-transparent to-white/10"></div>
+                        <span class="text-[10px] uppercase tracking-[0.3em] text-white/40 font-bold">Global Leaderboard</span>
+                        <div class="flex-1 h-px bg-gradient-to-l from-transparent to-white/10"></div>
+                    </div>
+
+                    <!-- Leaderboard -->
+                    <div class="space-y-2.5">
+                        <!-- Profitcorewealth — highlighted -->
+                        <div class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-gradient-to-r from-red-600/35 to-red-500/10 border border-red-500/40 shadow-lg shadow-red-950/40">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-red-500 to-red-700 text-white text-sm font-black flex items-center justify-center flex-shrink-0 shadow-md shadow-red-900/50">01</span>
+                                <span class="text-white font-bold text-sm tracking-wide truncate">Profitcorewealth</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 flex-shrink-0">
+                                <div class="flex items-center gap-0.5">
+                                    <svg class="w-3.5 h-3.5 text-red-400 fill-red-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3.5 h-3.5 text-red-400 fill-red-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3.5 h-3.5 text-red-400 fill-red-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3.5 h-3.5 text-red-400 fill-red-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3.5 h-3.5 text-red-400 fill-red-400/60" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                </div>
+                                <span class="text-white text-sm font-bold">4.9</span>
+                            </div>
+                        </div>
+
+                        <!-- Competitors -->
+                        <div class="flex items-center justify-between gap-3 px-3.5 py-3 rounded-xl border-b border-white/10 hover:bg-white/[0.04] transition-colors duration-200">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <span class="w-7 h-7 rounded-lg bg-white/5 text-white/40 text-xs font-bold flex items-center justify-center flex-shrink-0">02</span>
+                                <span class="text-white/50 text-sm truncate">eToro</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 flex-shrink-0">
+                                <div class="flex items-center gap-0.5">
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/15" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                </div>
+                                <span class="text-white/40 text-xs">4.6</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-3 px-3.5 py-3 rounded-xl border-b border-white/10 hover:bg-white/[0.04] transition-colors duration-200">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <span class="w-7 h-7 rounded-lg bg-white/5 text-white/40 text-xs font-bold flex items-center justify-center flex-shrink-0">03</span>
+                                <span class="text-white/50 text-sm truncate">Interactive Brokers</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 flex-shrink-0">
+                                <div class="flex items-center gap-0.5">
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/15" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                </div>
+                                <span class="text-white/40 text-xs">4.5</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between gap-3 px-3.5 py-3 rounded-xl border-b border-white/10 hover:bg-white/[0.04] transition-colors duration-200">
+                            <div class="flex items-center gap-3 min-w-0">
+                                <span class="w-7 h-7 rounded-lg bg-white/5 text-white/40 text-xs font-bold flex items-center justify-center flex-shrink-0">04</span>
+                                <span class="text-white/50 text-sm truncate">Fidelity</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 flex-shrink-0">
+                                <div class="flex items-center gap-0.5">
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                    <svg class="w-3 h-3 text-white/25 fill-white/25" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.446a1 1 0 00-.364 1.118l1.287 3.97c.3.922-.755 1.688-1.538 1.118l-3.367-2.446a1 1 0 00-1.175 0l-3.367 2.446c-.783.57-1.838-.196-1.538-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 9.397c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                                </div>
+                                <span class="text-white/40 text-xs">4.3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- International Awards -->
+                    <div class="mt-7 pt-6 border-t border-white/10">
+                        <span class="text-[10px] uppercase tracking-[0.3em] text-white/40 font-bold">International Recognition</span>
+                        <div class="mt-4 flex flex-wrap gap-2.5">
+                            <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2 text-[11px] font-semibold text-white/70">
+                                <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                FT 1000 — Europe
+                            </span>
+                            <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2 text-[11px] font-semibold text-white/70">
+                                <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Investment Trends 2026
+                            </span>
+                            <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-2 text-[11px] font-semibold text-white/70">
+                                <svg class="w-3.5 h-3.5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                Global Banking &amp; Finance
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Alpine.js for FAQ Accordion -->
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
+<style>
+    /* Slow orbit rotation for international rings */
+    @keyframes spinSlow {
+        from { transform: rotate(0deg) ; }
+        to   { transform: rotate(360deg); }
+    }
+    .animate-spin-slow        { animation: spinSlow 40s linear infinite; }
+    .animate-spin-slow-reverse { animation: spinSlow 55s linear infinite reverse; }
+
+    /* FAQ collapse animation */
+    .faq-answer {
+        overflow: hidden;
+    }
+</style>

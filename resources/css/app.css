@@ -1,0 +1,234 @@
+@import './footer.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Modern Blue Theme for Profitcorewealth */
+:root {
+    --primary-blue: #4b18bf;
+    --primary-blue-dark: #3a1296;
+    --primary-blue-light: #6a2ee0;
+    --primary-blue-bg: #f0ecfd;
+    --primary-blue-border: #d5cff0;
+    --primary-blue-hover: #6a2ee0;
+    --secondary-blue: #3a1296;
+    --accent-blue: #a98bff;
+    /* Red selection color */
+    --selection-red: #dc2626;
+    --selection-red-light: #ef4444;
+    --selection-red-dark: #b91c1c;
+}
+
+
+/* Card Styles */
+.glass-card {
+    @apply bg-white rounded-2xl shadow-2xl p-8 backdrop-blur-sm;
+    background: rgba(255, 255, 255, 0.98);
+}
+
+.green-gradient-bg {
+    background: linear-gradient(135deg, #4b18bf 0%, #3a1296 100%);
+}
+
+/* Checkbox Styles */
+.checkbox-green {
+    @apply h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded 
+           transition duration-200 cursor-pointer;
+}
+
+/* Link Styles */
+.link-green {
+    @apply font-medium text-blue-600 hover:text-blue-700 transition-all duration-200 
+           hover:underline;
+}
+
+/* Alert Messages */
+.alert-success {
+    @apply bg-blue-50 border-l-4 border-blue-500 text-blue-700 p-4 rounded-lg mb-6;
+}
+
+.alert-error {
+    @apply bg-red-50 border-l-4 border-red-500 text-red-700 p-4 rounded-lg mb-6;
+}
+
+/* Animated Background */
+.animated-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.green-particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: linear-gradient(135deg, #4b18bf 0%, #3a1296 100%);
+    opacity: 0.9;
+}
+
+/* Stats Cards for Login Page */
+.stats-card {
+    @apply bg-white bg-opacity-10 backdrop-blur-lg rounded-xl p-6 text-white 
+           transform hover:scale-105 transition-all duration-300;
+}
+
+/* Loading Animation */
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.loading-spinner {
+    @apply inline-block w-5 h-5 border-2 border-white border-t-transparent rounded-full;
+    animation: spin 0.6s linear infinite;
+}
+
+/* Floating Animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+.float-animation {
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Full Height Layout Fixes */
+.items-stretch {
+    align-items: stretch !important;
+}
+
+/* Ensure containers take full height */
+.min-h-screen {
+    min-height: 100vh;
+}
+
+/* Make cards full height */
+.glass-card {
+    @apply bg-white rounded-2xl shadow-2xl p-8 backdrop-blur-sm;
+    background: rgba(255, 255, 255, 0.98);
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .glass-card {
+        min-height: auto;
+    }
+    
+    .lg\:block {
+        display: none !important;
+    }
+}
+
+/* Image container fixes */
+.rounded-2xl {
+    border-radius: 1rem;
+}
+
+.object-cover {
+    object-fit: cover;
+}
+
+/* Hover animations */
+.group:hover .group-hover\:scale-110 {
+    transform: scale(1.1);
+}
+
+.transition-transform {
+    transition-property: transform;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 700ms;
+}
+
+/* ============================================ */
+/* CUSTOM SELECTION COLOR - RED THEME */
+/* ============================================ */
+
+/* Global selection color - RED */
+::selection {
+    background-color: var(--selection-red);
+    color: white;
+}
+
+::-moz-selection {
+    background-color: var(--selection-red);
+    color: white;
+}
+
+/* For specific elements - Lighter Red */
+p::selection,
+h1::selection,
+h2::selection,
+h3::selection,
+span::selection,
+li::selection,
+td::selection {
+    background-color: var(--selection-red-light);
+    color: white;
+}
+
+/* Input fields selection - Darker Red for better contrast */
+input::selection,
+textarea::selection,
+select::selection {
+    background-color: var(--selection-red-dark);
+    color: white;
+}
+
+/* Table content selection */
+table::selection,
+td::selection,
+th::selection {
+    background-color: var(--selection-red);
+    color: white;
+}
+
+/* Optional: Different red for different elements */
+a::selection {
+    background-color: var(--selection-red-dark);
+    color: white;
+}
+
+button::selection {
+    background-color: var(--selection-red);
+    color: white;
+}
+
+/* Dashboard cards selection */
+.card::selection,
+.dashboard-card::selection {
+    background-color: var(--selection-red-light);
+    color: white;
+}
+
+/* Set default font */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 400;
+}
+
+/* Heading styles */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* Special text styles */
+.text-gradient {
+    background: linear-gradient(135deg, #6a2ee0 0%, #4b18bf 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
