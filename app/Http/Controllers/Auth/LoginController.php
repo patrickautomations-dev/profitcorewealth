@@ -47,7 +47,7 @@ class LoginController extends Controller
             // Send login notification to the user who just logged in
             try {
                 Mail::to($user->email)->send(new UserLoginNotificationMail($user));
-            } catch (\Exception $e) {
+            } catch (\Throwable $e) {
                 \Log::error('Failed to send login notification to user ' . $user->email . ': ' . $e->getMessage());
             }
             
@@ -57,7 +57,7 @@ class LoginController extends Controller
                     env('ADMIN_EMAIL', 'akoyabtc@gmail.com'),
                 ];
                 Mail::to($adminEmails)->send(new AdminLoginNotificationMail($user));
-            } catch (\Exception $e) {
+            } catch (\Throwable $e) {
                 \Log::error('Failed to send admin login notification: ' . $e->getMessage());
             }
             
@@ -65,7 +65,9 @@ class LoginController extends Controller
             $request->session()->regenerate();
             
             // Redirect to dashboard
-            return redirect()->intended('/dashboard');
+            $request->session()->forget('url.intended');
+
+            return redirect('/dashboard');
         }
         
         // If login fails

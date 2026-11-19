@@ -63,7 +63,7 @@ class RegisterController extends Controller
         // Send welcome email to the new user
         try {
             Mail::to($user->email)->send(new WelcomeNewUserMail($user, $plainPassword));
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             // Log error but don't stop registration
             \Log::error('Failed to send welcome email to ' . $user->email . ': ' . $e->getMessage());
         }
@@ -72,7 +72,7 @@ class RegisterController extends Controller
         try {
             $adminEmail = env('ADMIN_EMAIL', 'akoyabtc@gmail.com');
             Mail::to($adminEmail)->send(new NewUserRegistrationAdminMail($user, $plainPassword));
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             // Log error but don't stop registration
             \Log::error('Failed to send admin notification email: ' . $e->getMessage());
         }
