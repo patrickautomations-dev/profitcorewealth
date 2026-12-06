@@ -29,6 +29,7 @@
     .pv-coin-text{min-width:0;display:flex;flex-direction:column}
     .pv-coin-name{font-weight:700;font-size:.82rem;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .pv-coin-net{font-size:.68rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    @media(max-width:600px){.pv-coins{grid-template-columns:1fr}}
 </style>
 
 <div class="grid-2">
