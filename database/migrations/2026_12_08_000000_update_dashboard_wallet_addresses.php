@@ -13,7 +13,7 @@ return new class extends Migration
             [
                 'coin' => 'ETH',
                 'label' => 'Ethereum (ETH)',
-                'network' => 'Ethereum (ERC-20)',
+                'network' => 'Ethereum',
                 'address' => '0xf486E395eB0110224c172B934Ae21C52961335b7',
                 'logo' => 'images/eth.png',
                 'color' => '#627eea',
@@ -27,6 +27,15 @@ return new class extends Migration
                 'logo' => 'images/Tron-logo.jfif',
                 'color' => '#26a17b',
                 'sort_order' => 2,
+            ],
+            [
+                'coin' => 'USDT_ERC20',
+                'label' => 'Tether (USDT – ERC20)',
+                'network' => 'ERC-20',
+                'address' => '0xf486E395eB0110224c172B934Ae21C52961335b7',
+                'logo' => 'images/eth.png',
+                'color' => '#26a17b',
+                'sort_order' => 3,
             ],
             [
                 'coin' => 'XRP',
