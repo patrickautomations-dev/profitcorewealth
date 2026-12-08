@@ -23,9 +23,14 @@ class WalletAddress extends Model
     ];
 
     /**
-     * Wallets ready for display on the deposit page, keyed by coin code.
+     * Wallets ready for display on the deposit page.
      *
-     * @return \Illuminate\Support\Collection<string, array>
+     * Keyed by the row id (not the coin code) so every active wallet is listed
+     * — even when two networks share the same coin code (e.g. USDT ERC-20 and
+     * USDT TRC-20). Keying by coin silently collapsed duplicates, which made
+     * some wallet addresses disappear from the deposit page.
+     *
+     * @return \Illuminate\Support\Collection<int, array>
      */
     public static function forDepositPage()
     {
@@ -34,15 +39,15 @@ class WalletAddress extends Model
             ->orderBy('sort_order')
             ->orderBy('id')
             ->get()
-            ->keyBy('coin')
-            ->map(function (self $w) {
-                return [
+            ->mapWithKeys(function (self $w) {
+                return [$w->id => [
+                    'coin' => $w->coin,
                     'label' => $w->label,
                     'network' => $w->network,
                     'addr' => $w->address,
                     'color' => $w->color,
                     'logo' => self::logoUrl($w->logo),
-                ];
+                ]];
             });
     }
 

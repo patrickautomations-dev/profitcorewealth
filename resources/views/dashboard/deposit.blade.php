@@ -38,10 +38,17 @@
             <div><h2>Make a Deposit</h2><p>Funds credit to your balance after confirmation</p></div>
         </div>
 
+        @php
+            $hasEth = $wallets->contains(fn ($w) => ($w['coin'] ?? '') === 'ETH');
+        @endphp
         <label class="lbl">Select payment method</label>
         <div class="pv-coins" id="coinGrid">
-            @foreach($wallets as $coin => $w)
-                <button type="button" class="pv-coin @if($coin === 'ETH') on @endif" data-coin="{{ $coin }}" data-label="{{ $w['label'] }}" onclick="pickCoin(this)">
+            @foreach($wallets as $walletKey => $w)
+                <button type="button" class="pv-coin @if($hasEth ? ($w['coin'] ?? '') === 'ETH' : $loop->first) on @endif"
+                    data-wallet="{{ $walletKey }}"
+                    data-coin="{{ $w['coin'] ?? '' }}"
+                    data-label="{{ $w['label'] }}"
+                    onclick="pickCoin(this)">
                     <span class="pv-coin-logo">
                         @if($w['logo'])<img src="{{ $w['logo'] }}" alt="">@else<i class="mdi mdi-currency-usd"></i>@endif
                     </span>
@@ -146,10 +153,14 @@
         btn.classList.add('on');
         estEq(); syncMethod();
     }
+    function currentWalletKey(){
+        const t=activeTile();
+        return t?t.dataset.wallet:null;
+    }
     function currentWallet(){
-        const w=WALLETS[currentCoin()];
-        if(w&&w.addr)return w;
-        return WALLETS['ETH']||null; // unknown coins share the ERC-20 address
+        const key=currentWalletKey();
+        const w=key!=null?WALLETS[key]:null;
+        return w&&w.addr?w:null;
     }
 
     const fix=(n)=>(n||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:4});
